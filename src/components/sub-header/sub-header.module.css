@@ -1,0 +1,18 @@
+.subHeader{
+    background-color: var(--vinho);
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+}
+.subHeaderContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+}
+.link{
+    text-decoration: none;
+    color: var(--laranja-destaque);
+    font-weight: 800;
+    font-size: 1rem;
+}
